@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    int c = 41;
+
+    printf("%d\n", c++);   // 41 (print first, then c becomes 42)
+    printf("%d\n", c);     // 42
+    printf("%d\n", --c);   // 41 (decrease first, then print)
+    printf("%d\n", c--);   // 41 (print first, then c becomes 40)
+    printf("%d\n", c);     // 40
+
+    return 0;
+}
