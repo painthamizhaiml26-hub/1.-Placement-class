@@ -1,0 +1,13 @@
+   #include <stdio.h>
+
+int main() {
+    float p, r, t, si;
+
+    printf("Enter p, r and t: ");
+    scanf("%f %f %f", &p, &r, &t);   // FIXED: format "%f %f %f"
+
+    si = (p * r * t) / 100;
+    printf("Simple interest = %.2f\n", si);
+
+    return 0;
+}
