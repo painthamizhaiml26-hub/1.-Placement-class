@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main()
+{
+    int c = 41;
+
+    printf("%d", c++);
+    printf("%d", c);
+    printf("%d", --c);
+    printf("%d", c--);
+    printf("%d", c);
+
+    return 0;
+}
