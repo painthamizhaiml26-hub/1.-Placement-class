@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {                                  // FIXED: main()
+    int sum = 0;                              // FIXED: sum declared and set to 0
+
+    for (int i = 1; i <= 10; i++) {           // FIXED: ',' → ';'
+        sum = sum + i;                        // FIXED: sum (நோட்டில் product என்று இருந்தது)
+    }
+
+    printf("Sum = %d\n", sum);
+    return 0;
+}
