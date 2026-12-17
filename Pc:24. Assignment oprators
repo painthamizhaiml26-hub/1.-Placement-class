@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main()
+{
+    int a = 10, b;
+    b = a;
+    printf("Value of a = %d\n", a);
+    printf("Value of b = %d", b);
+    return 0;
+}
+Output:Value of a = 10
+Value of b = 10
