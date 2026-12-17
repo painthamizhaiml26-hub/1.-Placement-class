@@ -1,0 +1,21 @@
+int main()
+{
+    int year, i;
+    printf("Enter year: ");
+    scanf("%d", &year);
+    for(i = 1; i <= 1; i++)
+    {
+        if(year % 4 == 0)
+        {
+            printf("Leap Year");
+        }
+        else
+        {
+            printf("Not a Leap Year");
+        }
+    }
+
+    return 0;
+}
+output:Enter year: 2024
+Leap Year
