@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main()
+{
+    int a[5], i, small, large;
+    printf("Enter 5 numbers:");
+    for(i=0;i<5;i++)
+        scanf("%d",&a[i]);
+    small = large = a[0];
+    for(i=1;i<5;i++)
+    {
+        if(a[i]<small)
+            small=a[i];
+        if(a[i]>large)
+            large=a[i];
+    }
+    printf("Smallest = %d\n",small);
+    printf("Largest = %d",large);
+    return 0;
+}
+Output:Enter 5 numbers: 10 5 20 3 15
+Smallest = 3
+Largest = 20
