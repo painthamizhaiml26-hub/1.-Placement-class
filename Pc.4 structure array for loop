@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+struct student
+{
+    int rollno;
+    int mark;
+};
+
+int main()
+{
+    struct student s[3];
+    int i;
+
+    for(i = 0; i < 3; i++)
+    {
+        printf("Enter rollno and mark: ");
+        scanf("%d %d", &s[i].rollno, &s[i].mark);
+    }
+
+    for(i = 0; i < 3; i++)
+    {
+        printf("\nRoll No = %d", s[i].rollno);
+        printf("\nMark = %d", s[i].mark);
+    }
+
+    return 0;
+}
+Output:Enter rollno and mark: 1 90
+Enter rollno and mark: 2 85
+Enter rollno and mark: 3 95
+
+Roll No = 1
+Mark = 90
+Roll No = 2
+Mark = 85
+Roll No = 3
+Mark = 95
