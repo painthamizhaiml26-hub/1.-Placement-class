@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int *p, i, n;
+
+    p = (int *)malloc(2 * sizeof(int));
+
+    printf("Enter 2 numbers: ");
+    for(i = 0; i < 2; i++)
+        scanf("%d", &p[i]);
+
+    p = (int *)realloc(p, 4 * sizeof(int));
+
+    printf("Enter 2 more numbers: ");
+    for(i = 2; i < 4; i++)
+        scanf("%d", &p[i]);
+
+    printf("Numbers are: ");
+    for(i = 0; i < 4; i++)
+        printf("%d ", p[i]);
+
+    free(p);
+
+    return 0;
+}
+Output:Enter 2 numbers: 10 20
+Enter 2 more numbers: 30 40
+Numbers are: 10 20 30 40
